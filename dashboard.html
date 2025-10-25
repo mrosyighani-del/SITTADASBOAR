@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard SITTA</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="dashboard-header">
+  <img src="logo UT.png" alt="Logo UT" class="logo-ut" />
+  <div class="greeting-box">
+    <h1 class="judul-dashboard">Selamat datang di Dashboard SITTA</h1>
+    <p class="sub-greeting" id="greeting"></p>
+  </div>
+</header>
+<section class="user-card">
+  <h3 class="greeting-user">Selamat malam</h3>
+  <ul>
+    <li><strong>Nama:</strong> <span id="namaUser"></span></li>
+    <li><strong>Role:</strong> <span id="roleUser"></span></li>
+    <li><strong>Lokasi:</strong> <span id="lokasiUser"></span></li>
+  </ul>
+</section>
+
+  <section class="dashboard-menu">
+    <div class="card" onclick="window.location.href='tracking.html'">Tracking Pengiriman</div>
+    <div class="card" onclick="window.location.href='monitoring.html'">Monitoring DO</div>
+    <div class="card" onclick="window.location.href='stok.html'">Stok Bahan Ajar</div>
+    <div class="card" onclick="window.location.href='rekap.html'">Rekap Bahan Ajar</div>
+    <div class="card" onclick="window.location.href='histori.html'">Histori Transaksi</div>
+  </section>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

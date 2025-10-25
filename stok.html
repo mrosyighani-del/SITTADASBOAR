@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stok Bahan Ajar</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="stok-container">
+    <h2>Informasi Stok Bahan Ajar</h2>
+
+    <div class="filter-bar">
+      <label for="filterStok">Filter Stok:</label>
+      <select id="filterStok" onchange="filterStok()">
+        <option value="all">Semua</option>
+        <option value="banyak">Banyak</option>
+        <option value="sedang">Menipis</option>
+        <option value="habis">Habis</option>
+      </select>
+    </div>
+
+    <table id="tabelStok">
+      <thead>
+        <tr>
+          <th>Nama Barang</th>
+          <th>Lokasi</th>
+          <th>Jenis</th>
+          <th>Edisi</th>
+          <th>Stok</th>
+          <th>Aksi</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Data akan dimasukkan lewat JavaScript -->
+      </tbody>
+    </table>
+  </div>
+
+  <!-- Modal Edit -->
+  <div class="modal" id="modalEdit">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('modalEdit')">&times;</span>
+      <img id="editCover" class="gambar-buku" alt="Cover Buku" />
+      <h3 id="editNama"></h3>
+      <p><strong>Kode Barang:</strong> <span id="editKodeBarang"></span></p>
+      <p><strong>Kode Lokasi:</strong> <span id="editKodeLokasi"></span></p>
+      <p><strong>Jenis:</strong> <span id="editJenis"></span></p>
+      <p><strong>Edisi:</strong> <span id="editEdisi"></span></p>
+      <p><strong>Stok:</strong> <span id="editStok"></span></p>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
